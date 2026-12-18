@@ -1,0 +1,152 @@
+@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+* {
+    box-sizing: border-box;
+}
+
+/* ---------------------------------------------------------------------------------- */
+
+/* Containers & Blocks */
+
+body {
+    background-image: linear-gradient(to bottom, #ac6868, #925a35);
+    width: 80%;
+    margin: 2% auto;
+}
+
+header {
+    background-image: linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
+    padding: 25px;
+    border: 2px solid #F3D4BAaa;
+    border-radius: 50px 15px;
+    float: left;
+    width: 27.5%;
+}
+
+aside {
+    float: left;
+    width: 27.5%;
+    position: relative;
+    bottom: 250px;
+    margin-top: 0;
+}
+
+div div:not(#zen-supporting, .wrapper) {
+    background: url(assets/images/sun_bg.svg) no-repeat top right,
+                linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
+    padding: 20px;
+    margin: 20px 0 0;
+    border-radius: 25px;
+}
+
+section > div:not(footer), #zen-supporting {
+    float: right;
+    width: 70%;
+}
+
+div.summary {
+    margin-bottom: 50px;
+}
+
+footer {
+    background-image: linear-gradient(to bottom, #F3D4BA, #f7c7a5d6);
+    border-radius: 25px;
+    margin: 2.5% 0;
+    padding: 2.5%;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-evenly;
+}
+
+ul {
+    list-style: none;
+    padding-left: 10%;
+    line-height:1.75em;
+}
+
+li {
+    font-family: "Lexend", sans-serif;
+}
+
+/* End Containers & Blocks */
+
+/* ---------------------------------------------------------------------------------- */
+
+/* Inline */
+
+h1, h2, h3 {
+    font-family: "Bricolage Grotesque", sans-serif;
+}
+
+h1 {
+    color: #851824;
+    letter-spacing: 2.5px;
+    margin-bottom: 0;
+}
+
+h2 {
+    text-transform: lowercase;
+    font-weight: normal;
+    font-style: italic;
+    color: #851824;
+    font-size: 1.25em;
+    margin: 5% 0;
+}
+
+h3 {
+    color: #5f0f18;
+    background-image: url(assets/images/info.svg);
+    background-position: center left;
+    background-repeat: no-repeat;
+    background-size: 1.25em;
+    padding-left: 1.5em;
+}
+
+p {
+    font-family: "Lexend", sans-serif;
+    color: #3d0306;
+}
+
+a {
+    color: #7a380c;
+    text-decoration: none;
+    font-family: "Lexend", sans-serif;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #b87e0a;
+}
+
+footer a {
+    font-size: 1.25em;
+}
+
+/* End Inline */
+
+/* ---------------------------------------------------------------------------------- */
+
+/* Media Queries */
+
+@media screen and (max-width: 1000px) {
+    * {
+        float: none;
+        clear: both;
+    }
+    header {
+        width: 100%;
+    }
+    aside {
+        width: 100%;
+        top: 0;
+    }
+    section > div:not(footer), #zen-supporting {
+        width: 100%;
+    }
+    .design-selection {
+        margin-top: 0;
+    }
+}
+
+/* End Media Queries */
